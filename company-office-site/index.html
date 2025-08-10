@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Offices — Modern Workspaces</title>
+  <meta name="description" content="Acme Offices: inspiring workplaces, flexible leases, and vibrant community across global hubs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Acme Offices home">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 21V8l9-5 9 5v13H3Z" fill="#111827"/>
+          <path d="M7 21V10l5-3 5 3v11H7Z" fill="#F9FAFB"/>
+          <circle cx="12" cy="16" r="2" fill="#111827"/>
+        </svg>
+        <span>Acme Offices</span>
+      </a>
+      <nav class="nav">
+        <a href="#spaces">Spaces</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#locations">Locations</a>
+        <a href="#contact" class="btn btn--sm">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Modern offices designed for focus and community</h1>
+          <p>Private suites, dedicated desks, and meeting rooms. Flexible terms in the heart of major cities.</p>
+          <div class="cta-group">
+            <a href="#contact" class="btn btn--primary">Book a tour</a>
+            <a href="#spaces" class="btn btn--ghost">View spaces</a>
+          </div>
+          <div class="trust">
+            <span>Trusted by teams at</span>
+            <ul>
+              <li>NovaTech</li>
+              <li>BlueRiver</li>
+              <li>Orbit Labs</li>
+              <li>ZenBank</li>
+            </ul>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.svg" alt="Sunlit modern office with collaborative seating" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section id="spaces" class="section">
+      <div class="container">
+        <h2 class="section-title">Workspaces for every team</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/private-office.svg" alt="Private office" />
+            <div class="card-body">
+              <h3>Private Offices</h3>
+              <p>Fully furnished, lockable offices for teams of 2–50. 24/7 access and premium acoustics.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/dedicated-desk.svg" alt="Dedicated desk" />
+            <div class="card-body">
+              <h3>Dedicated Desks</h3>
+              <p>Your own desk in a shared suite. Great for individuals who need consistency and community.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/meeting-room.svg" alt="Meeting room" />
+            <div class="card-body">
+              <h3>Meeting Rooms</h3>
+              <p>Bookable rooms with enterprise-grade AV, whiteboards, and on-site support.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="amenities" class="section section--muted">
+      <div class="container">
+        <h2 class="section-title">Amenities that elevate your day</h2>
+        <ul class="features">
+          <li>
+            <span class="feat-icon">⚡</span>
+            <h3>Fast, Secure Wi‑Fi</h3>
+            <p>Redundant fiber with private VLAN options.</p>
+          </li>
+          <li>
+            <span class="feat-icon">☕</span>
+            <h3>Barista Coffee</h3>
+            <p>Complimentary specialty coffee and tea.</p>
+          </li>
+          <li>
+            <span class="feat-icon">🛠️</span>
+            <h3>On‑site Support</h3>
+            <p>Friendly staff for IT help and concierge services.</p>
+          </li>
+          <li>
+            <span class="feat-icon">🧘</span>
+            <h3>Wellness Rooms</h3>
+            <p>Quiet spaces for recharge, prayer, or nursing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="locations" class="section">
+      <div class="container">
+        <h2 class="section-title">Global locations</h2>
+        <div class="locations-grid">
+          <div class="location">
+            <h3>New York</h3>
+            <p>Midtown, SoHo, and Williamsburg</p>
+          </div>
+          <div class="location">
+            <h3>London</h3>
+            <p>Shoreditch, Soho, and Southbank</p>
+          </div>
+          <div class="location">
+            <h3>Singapore</h3>
+            <p>Raffles Place and Tanjong Pagar</p>
+          </div>
+          <div class="location">
+            <h3>Berlin</h3>
+            <p>Mitte and Kreuzberg</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--emphasis">
+      <div class="container contact">
+        <div class="contact-copy">
+          <h2>Book a tour</h2>
+          <p>Tell us about your team and we’ll match you with the right space. Tours available in-person and virtual.</p>
+          <ul class="contact-list">
+            <li>Flexible leases from 1–36 months</li>
+            <li>All-inclusive pricing</li>
+            <li>Enterprise options available</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required placeholder="Jane Doe" />
+            <span class="error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" required placeholder="jane@company.com" />
+            <span class="error" data-error-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="teamSize">Team size</label>
+            <select id="teamSize" name="teamSize" required>
+              <option value="" disabled selected>Select...</option>
+              <option value="1-5">1–5</option>
+              <option value="6-15">6–15</option>
+              <option value="16-50">16–50</option>
+              <option value="51-100">51–100</option>
+              <option value=">100">100+</option>
+            </select>
+            <span class="error" data-error-for="teamSize"></span>
+          </div>
+          <div class="field">
+            <label for="message">What do you need?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your space, timing, and location preferences"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Request tour</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-small" aria-hidden="true">🏢</span>
+        <strong>Acme Offices</strong>
+        <span class="muted">© <span id="year"></span></span>
+      </div>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Careers</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
