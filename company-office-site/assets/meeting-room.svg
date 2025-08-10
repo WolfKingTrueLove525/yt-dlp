@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" rx="18" fill="#0f162e"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="#0b1020" stroke="#1f2a4a"/>
+  <circle cx="400" cy="120" r="70" fill="#7c5cff" opacity="0.25"/>
+  <text x="40" y="320" font-family="Inter, sans-serif" font-size="28" fill="#e7ecf8" font-weight="700">Meeting Rooms</text>
+  <text x="40" y="356" font-family="Inter, sans-serif" font-size="18" fill="#a1acc6">Bookable with pro AV</text>
+</svg>
